@@ -1,0 +1,10 @@
+FEATURE 1 — Entorno Docker + estructura base del proyecto
+FEATURE 2 — Autenticación y sistema de roles (JWT)
+FEATURE 3 — Gestión de eventos (Admin)
+FEATURE 4 — Sistema de RPPs y links únicos
+FEATURE 5 — Registro de invitados y compra de tickets
+FEATURE 6 — Generación de QR y envío por email
+FEATURE 7 — Scanner de QR (Guardia, mobile)
+FEATURE 8 — Dashboard Admin (estadísticas en tiempo real)
+FEATURE 9 — Dashboard RPP (sus registrados y stats)
+FEATURE 10 — Integración MercadoPago
